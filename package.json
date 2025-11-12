@@ -1,7 +1,10 @@
 {
-	"name": "vercel-mcp",
+	"name": "@iflow-mcp/vercel-mcp-server",
 	"version": "1.0.0",
 	"type": "module",
+	"bin": {
+		"vercel-mcp-server": "dist/index.js"
+	},
 	"scripts": {
 		"build": "tsc",
 		"start": "node dist/index.js",
